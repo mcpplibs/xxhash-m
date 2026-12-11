@@ -1,3 +1,5 @@
+> **本仓库已迁移。**它现在在 [mcpplibs/mwrap](https://github.com/mcpplibs/mwrap/tree/main/modules/xxhash) 中作为 `xxhash` feature 统一维护（`import mcpplibs.mwrap.xxhash;`）。本仓库和已发布的包保持原样，不再发布新版本。
+
 # xxhash
 
 > xxHash——极快的非加密散列，以 C++23 模块提供。
