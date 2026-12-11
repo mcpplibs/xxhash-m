@@ -1,3 +1,5 @@
+> **This repository has moved.** It is maintained in [mcpplibs/mwrap](https://github.com/mcpplibs/mwrap/tree/main/modules/xxhash) as the `xxhash` feature (`import mcpplibs.mwrap.xxhash;`). This repository and its published packages stay as they are and get no new releases.
+
 # xxhash
 
 > xxHash, the extremely fast non-cryptographic hash, through C++23 modules.
